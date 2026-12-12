@@ -1,13 +1,16 @@
-# A Reproducible Empirical Analysis Using R
+# A Reproducible Empirical Analysis Using R and Python
 
 ### Public Debt, Government Interest Burdens, and Private-Sector Credit in Sub-Saharan Africa
 
 **Research Coding Sample | Yale Tobin Pre-Doctoral Fellowship**
 
-**Author:** Solomon Dejenie  
-**Research Area:** Public Finance and Financial Regulation  
-**Programming Language:** R  
-**Research Focus:** Public Finance · Panel Econometrics · Financial Development · Reproducible Research
+| Project Information | Details |
+|---|---|
+| **Author** | Solomon Dejenie |
+| **Research Area** | Public Finance and Financial Regulation |
+| **Programming Languages** | R and Python |
+| **Research Methods** | Panel Econometrics, Fixed-Effects Estimation, Robustness Analysis |
+| **Geographic Focus** | Sub-Saharan Africa |
 
 ---
 
@@ -15,21 +18,30 @@
 
 This repository presents a reproducible empirical research project examining the relationship between public debt, government interest-payment burdens, and private-sector credit in Sub-Saharan Africa.
 
-Prepared as a research coding sample for the **Yale Tobin Pre-Doctoral Fellowship**, the project demonstrates an applied empirical workflow using R, including data preparation, exploratory analysis, panel-data econometrics, statistical inference, robustness assessment, and research reporting.
+Prepared as a research coding sample for the **Yale Tobin Pre-Doctoral Fellowship**, the project demonstrates an applied quantitative research workflow implemented in both **R and Python**.
 
-The repository is organized to help academic reviewers efficiently examine the research implementation, methodological documentation, empirical outputs, and reproducibility materials.
+The research combines data preparation, exploratory analysis, panel-data econometrics, statistical inference, robustness assessment, visualization, and research reporting.
 
-## Quick Access: Reviewer Resources
+The repository is structured to enable academic reviewers to access the research implementation, inspect the empirical outputs, understand the methodology, and follow the steps required to reproduce the analysis.
 
-The following documents provide direct access to the principal research materials.
+## Quick Access — Reviewer Resources
+
+The following resources provide direct access to the principal research materials.
 
 | Resource | Description |
 |---|---|
-| **[R Implementation — Yale_predoc.R](R_implementation/Yale_predoc.R)** | Complete R source code for the empirical research workflow, including data preparation, statistical analysis, model estimation, and output generation. |
-| **[Reviewer Report — HTML](outputs/reviewer_report.html)** | Browser-readable research report presenting the empirical analysis, findings, tables, figures, and methodological discussion. |
-| **[Professional R Coding Sample — PDF](outputs/Yale_R_Code_Sample.pdf)** | Formatted academic coding sample designed for convenient review, with selected code excerpts and supporting explanations. |
+| **[Reviewer Report (HTML)](outputs/reviewer_report.html)** | Browser-readable report presenting the research design, empirical analysis, results, tables, figures, and methodological discussion. |
+| **[Professional Coding Sample (PDF)](outputs/Yale_R_Code_Sample.pdf)** | Formatted academic coding sample with selected code excerpts and explanations. |
+| **[R Implementation](R_implementation/Yale_predoc.R)** | R source code for data preparation, econometric estimation, statistical inference, and analytical output generation. |
+| **[Python Implementation](Python_implementation/Yale_Public_Finance_Reproducible_Analysis.ipynb)** | Jupyter Notebook implementation demonstrating the empirical workflow using Python. |
+| **[Reproducibility Guide](documentation/reproducibility.md)** | Instructions covering the software environment, data requirements, execution steps, and research-output generation. |
 
-> **Suggested review order:** Begin with the HTML report to understand the research, examine the PDF coding sample for a concise presentation of the implementation, and then consult the complete R source code for technical verification.
+### Recommended reviewer navigation
+
+1. Read the **Reviewer Report** for the research motivation, empirical approach, and findings.
+2. Examine the **PDF Coding Sample** for a concise presentation of the implementation.
+3. Review the **R and Python source code** to inspect the analytical procedures.
+4. Consult the **Reproducibility Guide** to understand the computational workflow and reproduce the analysis.
 
 ---
 
@@ -37,19 +49,21 @@ The following documents provide direct access to the principal research material
 
 ### Research motivation
 
-Public borrowing and government debt-service obligations can influence domestic financial conditions and the availability of credit to private-sector borrowers. Understanding these relationships is particularly relevant in developing economies, where public financing requirements and financial-sector development interact.
+Public borrowing and government debt-service obligations may influence domestic financial conditions and the availability of credit to private-sector borrowers.
 
-This project investigates these relationships in a Sub-Saharan African country-panel setting.
+Understanding these relationships is particularly relevant in developing economies, where public financing requirements and financial-sector development interact.
+
+This project investigates these relationships using country-level panel data for Sub-Saharan Africa.
 
 ### Main research questions
 
 1. How is public debt associated with private-sector credit?
-2. What is the relationship between government interest-payment burdens and private-sector credit?
-3. How do the estimated relationships behave across alternative empirical specifications and robustness checks?
+2. What relationship exists between government interest-payment burdens and private-sector credit?
+3. How robust are the estimated relationships across alternative empirical specifications and sensitivity analyses?
 
 ### Empirical focus
 
-The analysis considers private-sector credit as the principal outcome variable and examines public debt and government interest-payment burdens as key explanatory variables.
+The analysis uses private-sector credit as the principal outcome variable and examines public debt and government interest-payment burdens as key explanatory variables.
 
 Additional macroeconomic controls are incorporated according to the empirical specifications.
 
@@ -61,17 +75,98 @@ The research follows a structured empirical workflow:
 
 1. **Data collection and preparation** — organize country-year observations and prepare the analytical panel.
 2. **Data quality assessment** — examine variable coverage, missing observations, and sample composition.
-3. **Exploratory analysis** — produce descriptive statistics and visualizations.
+3. **Exploratory analysis** — produce descriptive statistics and research visualizations.
 4. **Panel-data estimation** — estimate two-way fixed-effects specifications.
-5. **Statistical inference** — use country-clustered standard errors where specified.
+5. **Statistical inference** — apply country-clustered standard errors where specified.
 6. **Robustness assessment** — compare alternative specifications and sensitivity checks.
-7. **Research reporting** — generate tables, figures, logs, and reproducible documentation.
+7. **Research reporting** — generate analytical tables, figures, logs, and supporting documentation.
 
-The implementation is intended to make the analytical workflow transparent and independently inspectable.
+The implementation is designed to make the analytical workflow transparent and independently inspectable.
 
 ---
 
-## 3. Repository Structure
+## 3. Programming Implementations
+
+The repository includes R and Python implementations to demonstrate applied programming and quantitative research capabilities.
+
+### 3.1 R implementation
+
+**[Open the complete R implementation — Yale_predoc.R](R_implementation/Yale_predoc.R)**
+
+The R implementation provides the principal empirical workflow, including:
+
+- Data preparation and transformation.
+- Descriptive statistics and visualization.
+- Panel-data econometric estimation.
+- Two-way fixed-effects models.
+- Country-clustered statistical inference.
+- Robustness and sensitivity analysis.
+- Research output generation.
+
+### 3.2 Python implementation
+
+**[Open the Python implementation — Jupyter Notebook](Python_implementation/Yale_Public_Finance_Reproducible_Analysis.ipynb)**
+
+The Python implementation demonstrates the empirical workflow using Python-based statistical computing and data analysis.
+
+It provides reviewers with an additional implementation to inspect, including:
+
+- Data manipulation and analytical preparation.
+- Statistical analysis and visualization.
+- Econometric model implementation.
+- Research-output generation.
+- Computational verification and reproducibility components, where implemented.
+
+The two implementations should be interpreted according to their documented specifications. Differences in samples, estimators, or inference procedures should be checked before treating their numerical results as directly equivalent.
+
+---
+
+## 4. Research Report and Supporting Outputs
+
+### Reviewer report
+
+**[Read the complete Reviewer Report (HTML)](outputs/reviewer_report.html)**
+
+The HTML report provides a convenient browser-based presentation of the research, including the empirical workflow, methodological discussion, tables, figures, and reported results.
+
+### PDF coding sample
+
+**[View the Professional R Coding Sample (PDF)](outputs/Yale_R_Code_Sample.pdf)**
+
+The PDF provides a structured academic presentation of the implementation, with selected source-code excerpts and supporting explanations.
+
+### Supporting analytical materials
+
+- `outputs/figures/` — research visualizations and analytical figures.
+- `outputs/tables/` — descriptive statistics, regression results, and supporting tables.
+- `outputs/logs/` — execution records and model summaries.
+
+---
+
+## 5. Reproducibility and Research Transparency
+
+Reproducibility is a central component of this research submission.
+
+A dedicated guide is provided to help reviewers understand the computational environment, data requirements, execution process, and expected analytical outputs.
+
+**[Read the Reproducibility Guide — reproducibility.md](documentation/reproducibility.md)**
+
+The guide should document:
+
+- Required software and package dependencies.
+- Data sources and access instructions.
+- Data preparation and variable definitions.
+- Steps for executing the R implementation.
+- Steps for executing the Python notebook.
+- Expected outputs and output-directory structure.
+- Random seeds and computational settings, where applicable.
+- Known limitations and instructions for interpreting results.
+
+Where datasets are subject to external licensing or distribution restrictions, their sources and retrieval instructions should be documented rather than redistributing restricted data.
+
+---
+
+## 6. Repository Structure
 
 ```text
 reproducible-empirical-analysis-using-r/
@@ -82,6 +177,9 @@ reproducible-empirical-analysis-using-r/
 │
 ├── R_implementation/
 │   └── Yale_predoc.R
+│
+├── Python_implementation/
+│   └── Yale_Public_Finance_Reproducible_Analysis.ipynb
 │
 ├── data/
 │   ├── README.md
@@ -97,79 +195,41 @@ reproducible-empirical-analysis-using-r/
 │
 └── documentation/
     ├── research_methodology.md
-    └── data_sources.md
+    ├── data_sources.md
+    └── reproducibility.md
 ```
 
-*The structure above describes the intended organization. Individual files and folders should be included as they become available in the published repository.*
+*This is the intended repository organization. Ensure that the published file locations match the links above.*
 
 ---
 
-## 4. Additional Research Materials
+## 7. Software and Analytical Tools
 
-### Source code
+The project uses the following computational tools and libraries, as applicable to each implementation.
 
-The complete R implementation is provided for reviewers who wish to inspect the analytical procedures, model specifications, data transformations, and output-generation process.
+### R environment
 
-**[Open Yale_predoc.R](R_implementation/Yale_predoc.R)**
+- R — statistical computing and empirical analysis.
+- `dplyr` — data manipulation.
+- `ggplot2` — statistical visualization.
+- `readr` — data import.
+- `fixest` — fixed-effects econometric estimation.
+- `knitr` — reproducible reporting.
 
-### Reviewer report
+### Python environment
 
-The HTML report provides a convenient overview of the research workflow and empirical results. It is intended to be read directly in a web browser.
+- Python — scientific and statistical computing.
+- `pandas` — data manipulation.
+- `NumPy` — numerical computing.
+- `Matplotlib` — data visualization.
+- `statsmodels` — statistical and econometric analysis.
+- `Jupyter Notebook` — interactive research development and documentation.
 
-**[Read the Reviewer Report](outputs/reviewer_report.html)**
-
-### PDF coding sample
-
-The PDF presents a structured, professionally formatted coding sample for academic evaluation and convenient offline review.
-
-**[View the R Coding Sample (PDF)](outputs/Yale_R_Code_Sample.pdf)**
-
-### Supporting materials
-
-- `outputs/figures/` — research visualizations and analytical figures.
-- `outputs/tables/` — descriptive statistics, regression results, and supporting tables.
-- `outputs/logs/` — execution records and model summaries.
-- `data/README.md` — dataset documentation and data access instructions.
-- `documentation/` — research methodology, variable definitions, and data-source information.
+The precise package versions and execution requirements should be specified in the reproducibility documentation or environment files.
 
 ---
 
-## 5. Reproducibility and Research Transparency
-
-Reproducibility is an important component of this research submission.
-
-The repository is designed to provide access to:
-
-- The R source code used in the empirical analysis.
-- Documentation of data sources and variable preparation.
-- Analytical outputs, including tables and figures.
-- Model specifications and statistical results.
-- Supporting research reports and coding documentation.
-
-Where raw datasets are subject to external licensing or distribution restrictions, their sources and retrieval instructions should be documented rather than redistributing restricted files.
-
-Researchers seeking to reproduce the analysis should consult the data documentation and source-code instructions before execution.
-
----
-
-## 6. Software and Tools
-
-The project uses the R statistical computing environment for empirical analysis and research reporting.
-
-Relevant tools and packages include:
-
-- **R** — statistical computing and empirical analysis.
-- **dplyr** — data manipulation.
-- **ggplot2** — statistical visualization.
-- **readr** — data import.
-- **fixest** — fixed-effects econometric estimation.
-- **knitr** — reproducible reporting.
-
-The precise package versions and execution requirements should be documented in the project environment or supplementary instructions.
-
----
-
-## 7. Academic and Research Purpose
+## 8. Academic and Research Purpose
 
 This repository is submitted as a demonstration of applied quantitative research skills relevant to public finance, financial regulation, and empirical economic research.
 
@@ -179,14 +239,15 @@ It highlights the integration of:
 - Applied econometric methods.
 - Country-panel data analysis.
 - Quantitative research design.
+- R and Python implementation.
 - Reproducible analytical workflows.
 - Research documentation and communication.
 
-The materials are provided to support transparent academic evaluation of the research process and implementation.
+The materials are provided to support transparent academic evaluation of the research process, computational implementation, and empirical analysis.
 
 ---
 
-## 8. Author
+## 9. Author
 
 **Solomon Dejenie**
 
@@ -195,12 +256,12 @@ Data Analyst | Econometrics and Time Series | Financial Engineering
 MSc Financial Engineering Candidate  
 Foundation of Financial Engineering — WorldQuant University
 
-**GitHub:** [github.com/solomon-dejenie](https://github.com/solomon-dejenie)
+**GitHub Profile:** [github.com/solomon-dejenie](https://github.com/solomon-dejenie)
 
-**Research Repository:** A Reproducible Empirical Analysis Using R
+**Research Repository:** A Reproducible Empirical Analysis Using R and Python
 
 ---
 
 *Prepared for academic review — Yale Tobin Pre-Doctoral Fellowship.*
 
-*The empirical results should be interpreted in accordance with the sample coverage, model assumptions, and limitations documented in the accompanying research report.*
+*Empirical findings should be interpreted in accordance with the sample coverage, model assumptions, empirical specifications, and limitations documented in the accompanying research materials.*
