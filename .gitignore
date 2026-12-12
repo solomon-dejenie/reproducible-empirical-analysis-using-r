@@ -1,0 +1,16 @@
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+__pycache__/
+.ipynb_checkpoints/
+.env
+*.pem
+*.key
+.DS_Store
+Thumbs.db
+*.aux
+*.out
+*.toc
+*.fls
+*.fdb_latexmk

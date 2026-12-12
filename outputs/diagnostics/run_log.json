@@ -1,0 +1,236 @@
+{
+  "project": "Yale Pre-Doctoral Fellowship — R Coding Sample",
+  "author": "Solomon Dejenie",
+  "run_timestamp": "2026-12-12 12:57:17 EAT",
+  "r_version": "4.6.2",
+  "platform": "x86_64-w64-mingw32",
+  "study_period": [2000, 2023],
+  "world_bank_region_code": "SSF",
+  "raw_data_source_this_run": {
+    "private_credit_gdp": "cache",
+    "central_gov_debt_gdp": "cache",
+    "interest_payments_revenue": "cache",
+    "gdp_growth": "cache",
+    "inflation": "cache",
+    "tax_revenue_gdp": "cache"
+  },
+  "country_metadata_source_this_run": "cache",
+  "indicator_codes": {
+    "private_credit_gdp": "FS.AST.PRVT.GD.ZS",
+    "central_gov_debt_gdp": "GC.DOD.TOTL.GD.ZS",
+    "interest_payments_revenue": "GC.XPN.INTP.RV.ZS",
+    "gdp_growth": "NY.GDP.MKTP.KD.ZG",
+    "inflation": "FP.CPI.TOTL.ZG",
+    "tax_revenue_gdp": "GC.TAX.TOTL.GD.ZS"
+  },
+  "outcome": "private_credit_gdp",
+  "focal_exposures": [
+    "central_gov_debt_gdp",
+    "interest_payments_revenue"
+  ],
+  "controls": [
+    "gdp_growth",
+    "inflation",
+    "tax_revenue_gdp"
+  ],
+  "estimator": "Two-way fixed effects with country-clustered standard errors",
+  "formula": "private_credit_gdp ~ central_gov_debt_gdp + interest_payments_revenue +      gdp_growth + inflation + tax_revenue_gdp | iso3 + year",
+  "sample": {
+    "initial_panel": {
+      "countries": 48,
+      "country_year_obs": 1152,
+      "years": 24,
+      "balanced_frame": true
+    },
+    "regression_sample": {
+      "countries": 11,
+      "country_year_obs": 107,
+      "pct_of_initial_obs": 9.29
+    },
+    "complete_case": {
+      "countries": 13,
+      "country_year_obs": 114,
+      "singleton_obs_dropped": 7
+    },
+    "flow": [
+      {
+        "step": 0,
+        "requirement": "Initial panel (all SSA country-years)",
+        "n_obs": 1152,
+        "n_countries": 48,
+        "obs_dropped_at_step": null,
+        "pct_of_initial_obs": 100
+      },
+      {
+        "step": 1,
+        "requirement": "+ Domestic credit to private sector (% GDP)",
+        "n_obs": 1014,
+        "n_countries": 48,
+        "obs_dropped_at_step": 138,
+        "pct_of_initial_obs": 88.02
+      },
+      {
+        "step": 2,
+        "requirement": "+ Central government debt (% GDP)",
+        "n_obs": 119,
+        "n_countries": 15,
+        "obs_dropped_at_step": 895,
+        "pct_of_initial_obs": 10.33
+      },
+      {
+        "step": 3,
+        "requirement": "+ Interest payments (% revenue)",
+        "n_obs": 119,
+        "n_countries": 15,
+        "obs_dropped_at_step": 0,
+        "pct_of_initial_obs": 10.33
+      },
+      {
+        "step": 4,
+        "requirement": "+ GDP growth (annual %)",
+        "n_obs": 119,
+        "n_countries": 15,
+        "obs_dropped_at_step": 0,
+        "pct_of_initial_obs": 10.33
+      },
+      {
+        "step": 5,
+        "requirement": "+ Inflation, consumer prices (annual %)",
+        "n_obs": 114,
+        "n_countries": 13,
+        "obs_dropped_at_step": 5,
+        "pct_of_initial_obs": 9.9
+      },
+      {
+        "step": 6,
+        "requirement": "+ Tax revenue (% GDP)",
+        "n_obs": 114,
+        "n_countries": 13,
+        "obs_dropped_at_step": 0,
+        "pct_of_initial_obs": 9.9
+      },
+      {
+        "step": 7,
+        "requirement": "Drop fixed-effect singletons (country and year FE)",
+        "n_obs": 107,
+        "n_countries": 11,
+        "obs_dropped_at_step": 7,
+        "pct_of_initial_obs": 9.29
+      }
+    ],
+    "matches_earlier_reported_sizes": true
+  },
+  "panel": {
+    "n_rows": 1152,
+    "n_columns": 9,
+    "n_countries": 48,
+    "n_years": 24,
+    "balanced_frame": true,
+    "year_min": 2000,
+    "year_max": 2023,
+    "duplicate_country_year": 0,
+    "missingness": {
+      "private_credit_gdp": {
+        "missing_n": 138,
+        "coverage_pct": 88.02
+      },
+      "central_gov_debt_gdp": {
+        "missing_n": 1018,
+        "coverage_pct": 11.63
+      },
+      "interest_payments_revenue": {
+        "missing_n": 588,
+        "coverage_pct": 48.96
+      },
+      "gdp_growth": {
+        "missing_n": 29,
+        "coverage_pct": 97.48
+      },
+      "inflation": {
+        "missing_n": 103,
+        "coverage_pct": 91.06
+      },
+      "tax_revenue_gdp": {
+        "missing_n": 579,
+        "coverage_pct": 49.74
+      }
+    }
+  },
+  "estimation_n": 107,
+  "estimation_countries": 11,
+  "inference": {
+    "clusters_G": 11,
+    "t_reference_df": 10,
+    "small_cluster_threshold": 30,
+    "small_cluster_regime": true,
+    "wild_cluster_bootstrap": {
+      "status": "completed",
+      "note": "Restricted wild cluster bootstrap-t; p-values only (no inverted CIs).",
+      "replications_requested": 9999,
+      "weight_types": ["rademacher", "webb"],
+      "seed_base": 42,
+      "results": [
+        {
+          "term": "central_gov_debt_gdp",
+          "coef": -0.1602,
+          "se_cr1": 0.1152,
+          "t_hat": -1.3903,
+          "p_boot": 0.3008,
+          "B_effective": 2048,
+          "weight_type": "rademacher",
+          "mode": "full enumeration",
+          "G": 11,
+          "seed": 43
+        },
+        {
+          "term": "interest_payments_revenue",
+          "coef": 0.2968,
+          "se_cr1": 0.1983,
+          "t_hat": 1.497,
+          "p_boot": 0.248,
+          "B_effective": 2048,
+          "weight_type": "rademacher",
+          "mode": "full enumeration",
+          "G": 11,
+          "seed": 43
+        },
+        {
+          "term": "central_gov_debt_gdp",
+          "coef": -0.1602,
+          "se_cr1": 0.1152,
+          "t_hat": -1.3903,
+          "p_boot": 0.2957,
+          "B_effective": 9999,
+          "weight_type": "webb",
+          "mode": "random draws",
+          "G": 11,
+          "seed": 44
+        },
+        {
+          "term": "interest_payments_revenue",
+          "coef": 0.2968,
+          "se_cr1": 0.1983,
+          "t_hat": 1.497,
+          "p_boot": 0.2567,
+          "B_effective": 9999,
+          "weight_type": "webb",
+          "mode": "random draws",
+          "G": 11,
+          "seed": 44
+        }
+      ]
+    },
+    "leave_one_country_out": {
+      "status": "completed",
+      "countries": 11
+    }
+  },
+  "model_fit_statistics": {
+    "n": 107,
+    "r2": 0.9779,
+    "ar2": 0.9679,
+    "wr2": 0.1111
+  },
+  "independent_verification_max_abs_difference": 1.2212e-15,
+  "verification_tolerance": 1e-08
+}

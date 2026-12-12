@@ -1,0 +1,3 @@
+term,twfe_coef,dummy_ols_coef,absolute_difference,within_tolerance
+central_gov_debt_gdp,-0.16019273303520948,-0.16019273303520914,3.3306690738754696e-16,TRUE
+interest_payments_revenue,0.2967885344943941,0.29678853449439324,8.326672684688674e-16,TRUE

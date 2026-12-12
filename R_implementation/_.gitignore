@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+*.pyc
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+renv/library/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

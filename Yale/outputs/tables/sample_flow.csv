@@ -1,0 +1,8 @@
+step,requirement,n_obs,n_countries,obs_dropped_at_step,pct_of_initial_obs
+0,Initial panel (all SSA country-years),1152,48,NA,100
+1,+ Domestic credit to private sector (% GDP),1014,48,138,88.02
+2,+ Central government debt (% GDP),119,15,895,10.33
+3,+ Interest payments (% revenue),119,15,0,10.33
+4,+ GDP growth (annual %),119,15,0,10.33
+5,"+ Inflation, consumer prices (annual %)",114,13,5,9.9
+6,+ Tax revenue (% GDP),114,13,0,9.9

@@ -1,0 +1,13 @@
+sample,variable,label,n,mean,sd,median,min,max
+Initial panel (available observations),private_credit_gdp,Domestic credit to private sector (% GDP),1014,19.079374451033292,21.601250737136343,13.13953321490175,0,142.422045511185
+Initial panel (available observations),central_gov_debt_gdp,Central government debt (% GDP),134,38.95494469837232,26.07858555715635,34.227207511361,-1.17072566818484,174.684386535722
+Initial panel (available observations),interest_payments_revenue,Interest payments (% revenue),564,8.582789381542003,7.480713545542571,6.83326304538006,0.0189604280242727,47.8234617547039
+Initial panel (available observations),gdp_growth,GDP growth (annual %),1123,4.047471822563584,5.545073604085036,4.33001985464323,-46.0821223743007,63.3798754250602
+Initial panel (available observations),inflation,"Inflation, consumer prices (annual %)",1049,10.924368531718088,35.26902917568907,5.38610421570143,-16.8596910540644,557.20181736205
+Initial panel (available observations),tax_revenue_gdp,Tax revenue (% GDP),573,14.981219416649889,7.467704354359084,13.0275094295514,0.779702331211264,39.9998479174231
+Regression sample (complete case),private_credit_gdp,Domestic credit to private sector (% GDP),114,36.14455346905791,31.89774681450087,22.03165860272,4.87224031469532,127.203244242731
+Regression sample (complete case),central_gov_debt_gdp,Central government debt (% GDP),114,41.270905075111216,25.405923614629625,36.148582821440954,2.99271686140967,174.684386535722
+Regression sample (complete case),interest_payments_revenue,Interest payments (% revenue),114,9.811792643170174,8.419296733978983,8.45532798233819,0.860668348146778,44.45389651379
+Regression sample (complete case),gdp_growth,GDP growth (annual %),114,3.365373784351153,3.8117737005479073,3.789767595543775,-14.1442346163423,11.9162724376008
+Regression sample (complete case),inflation,"Inflation, consumer prices (annual %)",114,7.301997427344116,6.764860836388852,5.7829779641663155,-16.8596910540644,36.9647582875288
+Regression sample (complete case),tax_revenue_gdp,Tax revenue (% GDP),114,20.665586898183545,7.469788615559952,19.86314585772335,6.90293864613017,39.9862447033837

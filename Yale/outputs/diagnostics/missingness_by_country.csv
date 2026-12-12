@@ -1,0 +1,49 @@
+iso3,economy,n_years,missing_private_credit_gdp,missing_central_gov_debt_gdp,missing_interest_payments_revenue,missing_gdp_growth,missing_inflation,missing_tax_revenue_gdp
+AGO,Angola,24,15,24,0,0,0,0
+BDI,Burundi,24,0,24,13,0,0,13
+BEN,Benin,24,0,24,24,0,0,24
+BFA,Burkina Faso,24,0,18,2,0,0,2
+BWA,Botswana,24,0,6,6,0,0,6
+CAF,Central African Republic,24,1,24,10,0,0,10
+CIV,Cote d'Ivoire,24,0,24,1,0,0,1
+CMR,Cameroon,24,4,24,14,0,0,14
+COD,"Congo, Dem. Rep.",24,0,23,4,0,7,2
+COG,"Congo, Rep.",24,0,22,3,0,0,3
+COM,Comoros,24,0,24,24,0,1,24
+CPV,Cabo Verde,24,0,24,8,0,0,8
+ERI,Eritrea,24,9,24,24,12,24,24
+ETH,Ethiopia,24,15,17,1,0,0,1
+GAB,Gabon,24,4,24,14,0,0,14
+GHA,Ghana,24,0,24,1,0,0,1
+GIN,Guinea,24,0,24,24,0,5,24
+GMB,"Gambia, The",24,2,24,24,0,0,24
+GNB,Guinea-Bissau,24,0,24,17,0,0,17
+GNQ,Equatorial Guinea,24,0,24,7,0,0,7
+KEN,Kenya,24,0,24,14,0,0,14
+LBR,Liberia,24,0,24,24,0,2,24
+LSO,Lesotho,24,0,11,0,0,0,0
+MDG,Madagascar,24,0,24,3,0,0,3
+MLI,Mali,24,0,24,3,0,0,3
+MOZ,Mozambique,24,0,16,13,0,5,10
+MRT,Mauritania,24,9,24,24,0,0,24
+MUS,Mauritius,24,0,8,0,0,0,0
+MWI,Malawi,24,0,11,9,0,0,9
+NAM,Namibia,24,15,16,0,0,3,0
+NER,Niger,24,0,24,24,0,0,24
+NGA,Nigeria,24,0,24,24,0,0,24
+RWA,Rwanda,24,0,24,14,0,0,14
+SDN,Sudan,24,1,24,17,0,1,16
+SEN,Senegal,24,0,24,15,0,0,15
+SLE,Sierra Leone,24,0,24,24,0,7,24
+SOM,"Somalia, Fed. Rep.",24,18,22,20,0,24,17
+SSD,South Sudan,24,11,24,24,17,9,24
+STP,Sao Tome and Principe,24,0,24,24,0,0,24
+SWZ,Eswatini,24,0,13,3,0,4,3
+SYC,Seychelles,24,7,23,19,0,0,19
+TCD,Chad,24,2,24,24,0,0,24
+TGO,Togo,24,0,24,4,0,0,4
+TZA,Tanzania,24,0,24,9,0,0,9
+UGA,Uganda,24,11,18,15,0,0,15
+ZAF,South Africa,24,0,14,0,0,0,0
+ZMB,Zambia,24,11,12,1,0,0,1
+ZWE,Zimbabwe,24,3,24,16,0,11,16

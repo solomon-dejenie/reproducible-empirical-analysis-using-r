@@ -1,0 +1,14 @@
+OLS estimation, Dep. Var.: private_credit_gdp
+Observations: 107
+Fixed-effects: iso3: 11,  year: 19
+Standard-errors: Clustered (iso3) 
+                           Estimate Std. Error   t value Pr(>|t|) 
+central_gov_debt_gdp      -0.160193   0.115916 -1.381969  0.19707 
+interest_payments_revenue  0.296789   0.199443  1.488090  0.16757 
+gdp_growth                -0.259368   0.176917 -1.466038  0.17336 
+inflation                  0.053109   0.125947  0.421680  0.68218 
+tax_revenue_gdp           -0.320951   0.185073 -1.734184  0.11355 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+RMSE: 4.7516     Adj. R2: 0.967934
+               Within R2: 0.111092

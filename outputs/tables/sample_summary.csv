@@ -1,0 +1,4 @@
+sample,countries,country_year_obs,years_spanned,pct_of_initial_obs
+Initial panel,48,1152,2000-2023,100
+Complete case (before singleton removal),13,114,2000-2023,9.9
+Regression sample (estimation),11,107,2000-2023,9.29

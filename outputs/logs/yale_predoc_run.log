@@ -1,0 +1,28 @@
+[2026-12-12 12:57:08] INFO  Environment initialized. 
+[2026-12-12 12:57:08] INFO  Project root: C:/Users/soldm/Documents/YPF_R 
+[2026-12-12 12:57:08] INFO  R version: 4.6.2 
+[2026-12-12 12:57:08] INFO  Platform: x86_64-w64-mingw32 
+[2026-12-12 12:57:08] INFO  Using cached country metadata: data/raw/wb_ssa_country_metadata.csv 
+[2026-12-12 12:57:08] INFO  SSA economies in World Bank metadata: 48 
+[2026-12-12 12:57:08] INFO  Loading World Bank indicators... 
+[2026-12-12 12:57:08] INFO  Using cached raw file: data/raw/wdi_private_credit_gdp.csv 
+[2026-12-12 12:57:09] INFO  Using cached raw file: data/raw/wdi_central_gov_debt_gdp.csv 
+[2026-12-12 12:57:09] INFO  Using cached raw file: data/raw/wdi_interest_payments_revenue.csv 
+[2026-12-12 12:57:09] INFO  Using cached raw file: data/raw/wdi_gdp_growth.csv 
+[2026-12-12 12:57:09] INFO  Using cached raw file: data/raw/wdi_inflation.csv 
+[2026-12-12 12:57:09] INFO  Using cached raw file: data/raw/wdi_tax_revenue_gdp.csv 
+[2026-12-12 12:57:09] INFO  INITIAL PANEL: 48 countries x 24 years = 1,152 country-year rows (balanced frame: TRUE) 
+[2026-12-12 12:57:09] INFO  Country-year duplicate count: 0 
+[2026-12-12 12:57:09] INFO  REGRESSION SAMPLE: 107 country-years across 11 countries (9.3% of the 1,152 initial rows) 
+[2026-12-12 12:57:09] INFO    Complete case: 114 obs in 13 countries; 7 fixed-effect singleton obs dropped -> 107 obs in 11 countries. 
+[2026-12-12 12:57:09] INFO  Sample sizes match the values reported in earlier drafts. 
+[2026-12-12 12:57:12] INFO  Estimating two-way fixed-effects model with country-clustered SEs. 
+[2026-12-12 12:57:12] WARN  SMALL-CLUSTER REGIME: G = 11 country clusters (< 30). Conventional cluster-robust inference may over-reject; interpret analytical p-values with caution. 
+[2026-12-12 12:57:12] INFO  Running wild cluster bootstrap (G = 11, B = 9999, weights: rademacher, webb)... 
+[2026-12-12 12:57:12] INFO  Wild cluster bootstrap completed. 
+[2026-12-12 12:57:12] INFO  Maximum absolute coefficient difference: 1.221e-15 
+[2026-12-12 12:57:12] INFO  Independent coefficient verification passed. 
+[2026-12-12 12:57:18] INFO  Reviewer report written: outputs/REVIEWER_REPORT.html 
+[2026-12-12 12:57:18] INFO  All pipeline stages completed. 
+[2026-12-12 12:57:18] INFO  Outputs saved under: C:/Users/soldm/Documents/YPF_R/outputs 
+[2026-12-12 12:57:18] INFO  Research pipeline completed successfully. 

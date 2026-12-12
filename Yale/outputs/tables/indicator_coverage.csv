@@ -1,0 +1,7 @@
+variable,indicator,nonmissing_n,missing_n,coverage_pct
+private_credit_gdp,FS.AST.PRVT.GD.ZS,1014,138,88.02083333333334
+central_gov_debt_gdp,GC.DOD.TOTL.GD.ZS,134,1018,11.631944444444445
+interest_payments_revenue,GC.XPN.INTP.RV.ZS,564,588,48.95833333333333
+gdp_growth,NY.GDP.MKTP.KD.ZG,1123,29,97.48263888888889
+inflation,FP.CPI.TOTL.ZG,1049,103,91.05902777777779
+tax_revenue_gdp,GC.TAX.TOTL.GD.ZS,573,579,49.73958333333333

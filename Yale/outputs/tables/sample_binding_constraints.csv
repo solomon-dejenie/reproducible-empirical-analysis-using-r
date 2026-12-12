@@ -1,0 +1,7 @@
+variable,label,missing_in_initial_panel,obs_recovered_if_dropped,countries_in_sample_if_dropped
+central_gov_debt_gdp,Central government debt (% GDP),1018,378,34
+private_credit_gdp,Domestic credit to private sector (% GDP),138,15,14
+inflation,"Inflation, consumer prices (annual %)",103,5,15
+interest_payments_revenue,Interest payments (% revenue),588,0,13
+gdp_growth,GDP growth (annual %),29,0,13
+tax_revenue_gdp,Tax revenue (% GDP),579,0,13

@@ -1,0 +1,67 @@
+{
+  "clusters_G": 13,
+  "t_reference_df": 12,
+  "small_cluster_threshold": 30,
+  "small_cluster_regime": true,
+  "wild_cluster_bootstrap": {
+    "status": "completed",
+    "note": "Restricted wild cluster bootstrap-t; p-values only (no inverted CIs).",
+    "replications_requested": 9999,
+    "weight_types": ["rademacher", "webb"],
+    "seed_base": 42,
+    "results": [
+      {
+        "term": "central_gov_debt_gdp",
+        "coef": -0.1602,
+        "se_cr1": 0.1167,
+        "t_hat": -1.3729,
+        "p_boot": 0.3008,
+        "B_effective": 8192,
+        "weight_type": "rademacher",
+        "mode": "full enumeration",
+        "G": 13,
+        "seed": 43
+      },
+      {
+        "term": "interest_payments_revenue",
+        "coef": 0.2968,
+        "se_cr1": 0.2008,
+        "t_hat": 1.4783,
+        "p_boot": 0.249,
+        "B_effective": 8192,
+        "weight_type": "rademacher",
+        "mode": "full enumeration",
+        "G": 13,
+        "seed": 43
+      },
+      {
+        "term": "central_gov_debt_gdp",
+        "coef": -0.1602,
+        "se_cr1": 0.1167,
+        "t_hat": -1.3729,
+        "p_boot": 0.2925,
+        "B_effective": 9999,
+        "weight_type": "webb",
+        "mode": "random draws",
+        "G": 13,
+        "seed": 44
+      },
+      {
+        "term": "interest_payments_revenue",
+        "coef": 0.2968,
+        "se_cr1": 0.2008,
+        "t_hat": 1.4783,
+        "p_boot": 0.2433,
+        "B_effective": 9999,
+        "weight_type": "webb",
+        "mode": "random draws",
+        "G": 13,
+        "seed": 44
+      }
+    ]
+  },
+  "leave_one_country_out": {
+    "status": "completed",
+    "countries": 13
+  }
+}

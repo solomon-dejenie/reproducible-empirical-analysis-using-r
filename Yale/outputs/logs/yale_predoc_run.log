@@ -1,0 +1,27 @@
+[2026-12-12 10:33:32] INFO  Environment initialized. 
+[2026-12-12 10:33:32] INFO  Project root: C:/Users/soldm/Documents/YPF_R/Yale 
+[2026-12-12 10:33:32] INFO  R version: 4.6.2 
+[2026-12-12 10:33:32] INFO  Platform: x86_64-w64-mingw32 
+[2026-12-12 10:33:32] INFO  Using cached country metadata: data/raw/wb_ssa_country_metadata.csv 
+[2026-12-12 10:33:32] INFO  SSA economies in World Bank metadata: 48 
+[2026-12-12 10:33:32] INFO  Loading World Bank indicators... 
+[2026-12-12 10:33:32] INFO  Using cached raw file: data/raw/wdi_private_credit_gdp.csv 
+[2026-12-12 10:33:32] INFO  Using cached raw file: data/raw/wdi_central_gov_debt_gdp.csv 
+[2026-12-12 10:33:32] INFO  Using cached raw file: data/raw/wdi_interest_payments_revenue.csv 
+[2026-12-12 10:33:33] INFO  Using cached raw file: data/raw/wdi_gdp_growth.csv 
+[2026-12-12 10:33:33] INFO  Using cached raw file: data/raw/wdi_inflation.csv 
+[2026-12-12 10:33:33] INFO  Using cached raw file: data/raw/wdi_tax_revenue_gdp.csv 
+[2026-12-12 10:33:33] INFO  INITIAL PANEL: 48 countries x 24 years = 1,152 country-year rows (balanced frame: TRUE) 
+[2026-12-12 10:33:33] INFO  Country-year duplicate count: 0 
+[2026-12-12 10:33:33] INFO  REGRESSION SAMPLE: 114 country-years across 13 countries (9.9% of the 1,152 initial rows) 
+[2026-12-12 10:33:33] WARN  Sample sizes in this run differ from those reported earlier: estimation_countries, estimation_obs. Update the README and write-up to the values in sample_summary.csv. 
+[2026-12-12 10:33:34] INFO  Estimating two-way fixed-effects model with country-clustered SEs. 
+[2026-12-12 10:33:34] WARN  fixest p-values differ from t(G-1) p-values; check fixest's ssc()/t.df settings before citing the reported p-values. 
+[2026-12-12 10:33:34] WARN  SMALL-CLUSTER REGIME: G = 13 country clusters (< 30). Conventional cluster-robust inference may over-reject; interpret analytical p-values with caution. 
+[2026-12-12 10:33:34] INFO  Running wild cluster bootstrap (G = 13, B = 9999, weights: rademacher, webb)... 
+[2026-12-12 10:33:35] INFO  Wild cluster bootstrap completed. 
+[2026-12-12 10:33:35] INFO  Maximum absolute coefficient difference: 8.327e-16 
+[2026-12-12 10:33:35] INFO  Independent coefficient verification passed. 
+[2026-12-12 10:33:35] INFO  All pipeline stages completed. 
+[2026-12-12 10:33:35] INFO  Outputs saved under: C:/Users/soldm/Documents/YPF_R/Yale/outputs 
+[2026-12-12 10:33:35] INFO  Research pipeline completed successfully. 

@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "Public Debt, Interest Burdens, and Private-Sector Credit in Sub-Saharan Africa: A Reproducible Research Code Sample"
+type: software
+authors:
+  - family-names: Dejenie
+    given-names: Solomon
+version: 1.0.0
+date-released: 2026-12-10
+license: MIT
+repository-code: "https://github.com/YOUR-USERNAME/Yale_Public_Finance_Research"
+abstract: >-
+  Reproducible R and Python pipelines estimating the association between central government
+  debt, interest burdens and private-sector credit in Sub-Saharan Africa (World Bank WDI,
+  2000-2023) using two-way fixed effects, independent coefficient verification, and
+  small-cluster inference (CR2 with Satterthwaite degrees of freedom; wild cluster bootstrap).
+keywords:
+  - panel econometrics
+  - fixed effects
+  - public debt
+  - private credit
+  - Sub-Saharan Africa
+  - reproducible research

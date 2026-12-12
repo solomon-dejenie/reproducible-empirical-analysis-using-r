@@ -1,0 +1,36 @@
+{
+  "n_rows": 1152,
+  "n_columns": 9,
+  "n_countries": 48,
+  "n_years": 24,
+  "balanced_frame": true,
+  "year_min": 2000,
+  "year_max": 2023,
+  "duplicate_country_year": 0,
+  "missingness": {
+    "private_credit_gdp": {
+      "missing_n": 138,
+      "coverage_pct": 88.02
+    },
+    "central_gov_debt_gdp": {
+      "missing_n": 1018,
+      "coverage_pct": 11.63
+    },
+    "interest_payments_revenue": {
+      "missing_n": 588,
+      "coverage_pct": 48.96
+    },
+    "gdp_growth": {
+      "missing_n": 29,
+      "coverage_pct": 97.48
+    },
+    "inflation": {
+      "missing_n": 103,
+      "coverage_pct": 91.06
+    },
+    "tax_revenue_gdp": {
+      "missing_n": 579,
+      "coverage_pct": 49.74
+    }
+  }
+}

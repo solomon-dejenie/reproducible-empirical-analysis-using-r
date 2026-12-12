@@ -1,0 +1,7 @@
+variable,indicator_code,file,n_rows,source_this_run,file_modified
+private_credit_gdp,FS.AST.PRVT.GD.ZS,data/raw/wdi_private_credit_gdp.csv,1152,cache,2026-12-12 01:46:08
+central_gov_debt_gdp,GC.DOD.TOTL.GD.ZS,data/raw/wdi_central_gov_debt_gdp.csv,1152,cache,2026-12-12 01:47:33
+interest_payments_revenue,GC.XPN.INTP.RV.ZS,data/raw/wdi_interest_payments_revenue.csv,1152,cache,2026-12-12 01:48:20
+gdp_growth,NY.GDP.MKTP.KD.ZG,data/raw/wdi_gdp_growth.csv,1152,cache,2026-12-12 01:49:06
+inflation,FP.CPI.TOTL.ZG,data/raw/wdi_inflation.csv,1152,cache,2026-12-12 01:49:56
+tax_revenue_gdp,GC.TAX.TOTL.GD.ZS,data/raw/wdi_tax_revenue_gdp.csv,1152,cache,2026-12-12 10:32:35

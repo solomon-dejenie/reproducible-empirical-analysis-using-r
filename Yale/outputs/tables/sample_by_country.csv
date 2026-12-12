@@ -1,0 +1,49 @@
+iso3,economy,n_panel_years,n_estimation_obs,first_estimation_year,last_estimation_year,in_estimation_sample
+BWA,Botswana,24,18,2006,2023,TRUE
+MUS,Mauritius,24,16,2000,2019,TRUE
+LSO,Lesotho,24,13,2008,2020,TRUE
+MWI,Malawi,24,13,2009,2023,TRUE
+ZMB,Zambia,24,11,2011,2021,TRUE
+ZAF,South Africa,24,10,2000,2023,TRUE
+SWZ,Eswatini,24,9,2010,2019,TRUE
+MOZ,Mozambique,24,8,2016,2023,TRUE
+BFA,Burkina Faso,24,6,2018,2023,TRUE
+UGA,Uganda,24,6,2018,2023,TRUE
+COG,"Congo, Rep.",24,2,2009,2010,TRUE
+NAM,Namibia,24,1,2015,2015,TRUE
+SYC,Seychelles,24,1,2008,2008,TRUE
+AGO,Angola,24,0,NA,NA,FALSE
+BDI,Burundi,24,0,NA,NA,FALSE
+BEN,Benin,24,0,NA,NA,FALSE
+CAF,Central African Republic,24,0,NA,NA,FALSE
+CIV,Cote d'Ivoire,24,0,NA,NA,FALSE
+CMR,Cameroon,24,0,NA,NA,FALSE
+COD,"Congo, Dem. Rep.",24,0,NA,NA,FALSE
+COM,Comoros,24,0,NA,NA,FALSE
+CPV,Cabo Verde,24,0,NA,NA,FALSE
+ERI,Eritrea,24,0,NA,NA,FALSE
+ETH,Ethiopia,24,0,NA,NA,FALSE
+GAB,Gabon,24,0,NA,NA,FALSE
+GHA,Ghana,24,0,NA,NA,FALSE
+GIN,Guinea,24,0,NA,NA,FALSE
+GMB,"Gambia, The",24,0,NA,NA,FALSE
+GNB,Guinea-Bissau,24,0,NA,NA,FALSE
+GNQ,Equatorial Guinea,24,0,NA,NA,FALSE
+KEN,Kenya,24,0,NA,NA,FALSE
+LBR,Liberia,24,0,NA,NA,FALSE
+MDG,Madagascar,24,0,NA,NA,FALSE
+MLI,Mali,24,0,NA,NA,FALSE
+MRT,Mauritania,24,0,NA,NA,FALSE
+NER,Niger,24,0,NA,NA,FALSE
+NGA,Nigeria,24,0,NA,NA,FALSE
+RWA,Rwanda,24,0,NA,NA,FALSE
+SDN,Sudan,24,0,NA,NA,FALSE
+SEN,Senegal,24,0,NA,NA,FALSE
+SLE,Sierra Leone,24,0,NA,NA,FALSE
+SOM,"Somalia, Fed. Rep.",24,0,NA,NA,FALSE
+SSD,South Sudan,24,0,NA,NA,FALSE
+STP,Sao Tome and Principe,24,0,NA,NA,FALSE
+TCD,Chad,24,0,NA,NA,FALSE
+TGO,Togo,24,0,NA,NA,FALSE
+TZA,Tanzania,24,0,NA,NA,FALSE
+ZWE,Zimbabwe,24,0,NA,NA,FALSE

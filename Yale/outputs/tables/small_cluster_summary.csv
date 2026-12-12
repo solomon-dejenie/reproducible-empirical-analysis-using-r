@@ -1,0 +1,2 @@
+clusters_G,t_reference_df,critical_value_t,critical_value_normal,threshold_G,below_threshold,min_obs_per_cluster,median_obs_per_cluster,max_obs_per_cluster,largest_cluster_share_pct
+13,12,2.1788128296672284,1.9599639845400536,30,TRUE,1,9,18,15.79

@@ -1,0 +1,64 @@
+YALE PRE-DOCTORAL R RESEARCH PIPELINE — RUN SUMMARY
+====================================================
+Run time: 2026-12-12 10:33:35 EAT
+R version: 4.6.2
+Study period: 2000 to 2023
+
+SAMPLE TRANSPARENCY
+  Initial panel:     48 countries x 24 years = 1,152 country-year rows
+  Regression sample: 13 countries, 114 country-year observations (9.9% of initial rows)
+  Matches sizes reported in earlier drafts: FALSE
+  Step-by-step attrition: outputs/tables/sample_flow.csv
+
+SMALL-CLUSTER INFERENCE
+  Clusters (countries) G = 13; t reference df = 12; below 30-cluster threshold: TRUE
+  Cluster sizes: min 1, median 9.0, max 18 observations
+  central_gov_debt_gdp        rademacher p = 0.3008  (full enumeration, B = 8192)
+  interest_payments_revenue   rademacher p = 0.2490  (full enumeration, B = 8192)
+  central_gov_debt_gdp        webb       p = 0.2925  (random draws, B = 9999)
+  interest_payments_revenue   webb       p = 0.2433  (random draws, B = 9999)
+
+Maximum verification difference: 8.326673e-16
+Verification passed: TRUE
+
+Files written by this run:
+- data/processed/wdi_ssa_estimation_sample.csv
+- data/processed/wdi_ssa_panel_flagged.csv
+- data/raw/download_manifest.csv
+- data/raw/wb_ssa_country_metadata.csv
+- data/raw/wdi_central_gov_debt_gdp.csv
+- data/raw/wdi_gdp_growth.csv
+- data/raw/wdi_inflation.csv
+- data/raw/wdi_interest_payments_revenue.csv
+- data/raw/wdi_private_credit_gdp.csv
+- data/raw/wdi_tax_revenue_gdp.csv
+- outputs/diagnostics/bootstrap_estimator_check.csv
+- outputs/diagnostics/data_diagnostics.json
+- outputs/diagnostics/inference_status.json
+- outputs/diagnostics/missingness_by_country.csv
+- outputs/diagnostics/run_log.json
+- outputs/diagnostics/session_info.txt
+- outputs/figures/coverage.png
+- outputs/figures/outcome_trend.png
+- outputs/figures/sample_flow.png
+- outputs/figures/sample_inclusion_map.png
+- outputs/figures/twfe_focal_coefficients.png
+- outputs/logs/RUN_SUMMARY.txt
+- outputs/logs/yale_predoc_run.log
+- outputs/tables/cluster_sizes.csv
+- outputs/tables/descriptive_statistics.csv
+- outputs/tables/indicator_coverage.csv
+- outputs/tables/inference_comparison.csv
+- outputs/tables/leave_one_country_out.csv
+- outputs/tables/outcome_trend.csv
+- outputs/tables/sample_binding_constraints.csv
+- outputs/tables/sample_by_country.csv
+- outputs/tables/sample_flow.csv
+- outputs/tables/sample_prior_report_check.csv
+- outputs/tables/sample_summary.csv
+- outputs/tables/small_cluster_summary.csv
+- outputs/tables/ssa_country_metadata.csv
+- outputs/tables/twfe_focal_coefs.csv
+- outputs/tables/twfe_full_table.csv
+- outputs/tables/twfe_independent_verification.csv
+- outputs/tables/twfe_model_summary.txt
