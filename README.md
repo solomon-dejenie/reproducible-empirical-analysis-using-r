@@ -22,12 +22,17 @@ Click any button to open the material directly. Everything needed for a full rev
 
 <div align="center">
 
-| | Resource | What you will find | Opens |
-|:-:|---|---|:-:|
-| 📄 | **[Coding Sample (PDF)](outputs/Yale_R_Code_Sample.pdf)** | Formatted academic document: research question, methodology, line-numbered code excerpts, tables, figures, reproducibility notes, and limitations. | In GitHub viewer |
-| 🌐 | **[Reviewer Report (HTML)](https://htmlpreview.github.io/?https://github.com/solomon-dejenie/reproducible-empirical-analysis-using-r/blob/main/outputs/reviewer_report.html)** | Interactive report with the empirical analysis, tables, figures, and methodological discussion. | In your browser |
-| 💻 | **[R Implementation (`Yale_predoc.R`)](R_implementation/Yale_predoc.R)** | Complete R source: data preparation, estimation, inference, verification, and output generation. | In GitHub viewer |
+## Research Documentation & Reproducible Materials
 
+The following materials provide access to the academic coding sample, empirical findings, and complete research implementation.
+
+| Resource | Description | Access |
+|:---:|---|:---:|
+| 📄 **Coding Sample (PDF)** | Professionally formatted academic document presenting the research question, methodology, selected line-numbered code excerpts, empirical tables, figures, reproducibility procedures, and research limitations. | [View PDF](outputs/Yale_R_Code_Sample.pdf) · [Download PDF](outputs/Yale_R_Code_Sample.pdf) |
+| 🌐 **Reviewer Report (HTML)** | Browser-based research report presenting the empirical analysis, regression tables, visualizations, and methodological discussion. | [View HTML Report](https://htmlpreview.github.io/?https://github.com/solomon-dejenie/reproducible-empirical-analysis-using-r/blob/main/outputs/reviewer_report.html) |
+| 💻 **R Implementation** | Complete reproducible R source code covering data preparation, econometric estimation, statistical inference, model verification, and output generation. | [View R Source](R_implementation/Yale_predoc.R) |
+
+**Reproducibility:** The complete implementation and supporting research materials are provided to facilitate independent examination and replication of the empirical workflow.
 </div>
 
 > **Suggested review path (about 20 minutes):** 🌐 read the **Reviewer Report** for the research story → 📄 open the **PDF** for a concise view of the implementation → 💻 consult the **R source** to verify any step.
