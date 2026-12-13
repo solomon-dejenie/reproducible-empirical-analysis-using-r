@@ -20,21 +20,17 @@
 
 Click any button to open the material directly. Everything needed for a full review is in these three documents.
 
-<div align="center">
-
 ## Research Documentation & Reproducible Materials
 
 The following materials provide access to the academic coding sample, empirical findings, and complete research implementation.
 
-## Reviewer Resources
-
 | Resource | Description | Access |
-|---|---|---|
-| Coding Sample (PDF) | Academic research and selected R code excerpts. | [View PDF](./outputs/Yale_R_Code_Sample.pdf) |
-| Reviewer Report (HTML) | Empirical results, regression tables, and figures. | [View Report](./outputs/reviewer_report.html) |
-| R Implementation | Complete reproducible R source code. | [View R Source](./R_implementation/Yale_predoc.R) |
+|:---:|---|:---:|
+| 📄 **Coding Sample (PDF)** | Professionally formatted academic document presenting the research question, methodology, selected line-numbered code excerpts, empirical tables, figures, reproducibility procedures, and research limitations. | [View PDF](outputs/Yale_R_Code_Sample.pdf) · [Download PDF](outputs/Yale_R_Code_Sample.pdf) |
+| 🌐 **Reviewer Report (HTML)** | Browser-based research report presenting the empirical analysis, regression tables, visualizations, and methodological discussion. | [View HTML Report](https://htmlpreview.github.io/?https://github.com/solomon-dejenie/reproducible-empirical-analysis-using-r/blob/main/outputs/reviewer_report.html) |
+| 💻 **R Implementation** | Complete reproducible R source code covering data preparation, econometric estimation, statistical inference, model verification, and output generation. | [View R Source](R_implementation/Yale_predoc.R) |
+
 **Reproducibility:** The complete implementation and supporting research materials are provided to facilitate independent examination and replication of the empirical workflow.
-</div>
 
 > **Suggested review path (about 20 minutes):** 🌐 read the **Reviewer Report** for the research story → 📄 open the **PDF** for a concise view of the implementation → 💻 consult the **R source** to verify any step.
 >
