@@ -28,7 +28,7 @@ The following materials provide access to the academic coding sample, empirical 
 
 | Resource | Description | Access |
 |:---:|---|:---:|
-| 📄 **Coding Sample (PDF)** | Professionally formatted academic document presenting the research question, methodology, selected line-numbered code excerpts, empirical tables, figures, reproducibility procedures, and research limitations. | [View PDF](outputs/Yale_R_Code_Sample.pdf) · [Download PDF](outputs/Yale_R_Code_Sample.pdf) |
+| 📄 **Coding Sample (PDF)** | Professionally formatted academic document presenting the research question, methodology, selected line-numbered code excerpts, empirical tables, figures, reproducibility procedures, and research limitations. | [View PDF]([outputs/Yale_R_Code_Sample.pdf](https://solomon-dejenie.github.io/reproducible-empirical-analysis-using-r/outputs/Yale_R_Code_Sample.pdf?utm_source=chatgpt.com)) · [Download PDF](outputs/Yale_R_Code_Sample.pdf) |
 | 🌐 **Reviewer Report (HTML)** | Browser-based research report presenting the empirical analysis, regression tables, visualizations, and methodological discussion. | [View HTML Report](https://htmlpreview.github.io/?https://github.com/solomon-dejenie/reproducible-empirical-analysis-using-r/blob/main/outputs/reviewer_report.html) |
 | 💻 **R Implementation** | Complete reproducible R source code covering data preparation, econometric estimation, statistical inference, model verification, and output generation. | [View R Source](https://github.com/solomon-dejenie/reproducible-empirical-analysis-using-r/blob/main/yale_predoc.R) |
 
